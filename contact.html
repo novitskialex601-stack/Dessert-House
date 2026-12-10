@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean & Bloom | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><span class="logo-mark">✿</span> BEAN <span>&</span> BLOOM</a>
+    <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Open navigation menu">
+    <label class="menu-toggle-label" for="menu-toggle" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </label>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Coffee menu</a><a href="desserts.html">Desserts</a><a class="active" href="contact.html">Contact</a>
+    </nav>
+    <a class="header-button" href="menu.html">Explore menu</a>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">WE'D LOVE TO SEE YOU</p>
+      <h1>Let's make it<br><em>a coffee date.</em></h1>
+      <p>Drop by, send us a note, or simply come say hello.</p>
+    </section>
+
+    <!-- Contact details and form are laid out with Flexbox -->
+    <section class="contact-section section-pad">
+      <div class="contact-info">
+        <p class="eyebrow">GET IN TOUCH</p><h2>Find your way<br><em>to good coffee.</em></h2>
+        <div class="contact-detail"><span>⌖</span><div><strong>Address</strong><p>12 Rustaveli Avenue, Tbilisi, Georgia</p></div></div>
+        <div class="contact-detail"><span>✉</span><div><strong>Email</strong><p>hello@beanandbloom.example</p></div></div>
+        <div class="contact-detail"><span>◷</span><div><strong>Opening hours</strong><p>Monday – Sunday<br>09:00 – 20:00</p></div></div>
+      </div>
+      <!-- This is a visual-only form; no backend is connected -->
+      <form class="contact-form" action="#" method="get">
+        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Name">
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com">
+        <label for="message">Your message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..."></textarea>
+        <button class="button button-dark" type="submit">Send message ↗</button>
+        <small>Demo form for the project — it does not send messages.</small>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="logo" href="index.html">✿ BEAN <span>&</span> BLOOM</a><p>Made for slow mornings and good company.</p><small>© 2026 Bean & Bloom Coffee House</small></footer>
+</body>
+</html>
