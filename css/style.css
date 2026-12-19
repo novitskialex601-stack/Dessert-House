@@ -510,3 +510,69 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
     transition-duration: .01ms !important;
   }
 }
+
+/* EXTRA POLISH — shared details and the new gallery page */
+:root {
+  --shadow-soft: 0 14px 34px rgba(46, 36, 30, .08);
+}
+
+.site-header { position: relative; z-index: 5; }
+.main-nav a { padding: 8px 0; }
+.main-nav a.active { font-weight: 800; }
+.button, .header-button { transition: transform .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease; }
+.button:hover, .header-button:hover { box-shadow: var(--shadow-soft); }
+
+.visit-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: #f3e9e2;
+}
+.visit-copy { max-width: 530px; }
+.visit-copy > p:not(.eyebrow) { max-width: 430px; color: var(--muted); font-size: 13px; }
+.visit-copy .button { margin-top: 12px; }
+.visit-details { min-width: 270px; display: grid; gap: 18px; }
+.visit-details > div { display: flex; align-items: center; gap: 16px; padding: 17px 20px; background: rgba(255,255,255,.62); border: 1px solid rgba(80,57,45,.10); }
+.visit-details span { color: var(--orange); font-size: 25px; }
+.visit-details p { margin: 0; color: var(--muted); font-size: 12px; }
+.visit-details strong { color: var(--brown); }
+
+.gallery-hero { padding-top: 86px; padding-bottom: 82px; }
+.gallery-section { background: var(--paper); }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 230px;
+  gap: 18px;
+}
+.gallery-item { position: relative; overflow: hidden; margin: 0; background: var(--cream); }
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
+.gallery-item:hover img { transform: scale(1.06); }
+.gallery-item::after { content: ""; position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(35,25,20,.62)); pointer-events: none; }
+.gallery-item figcaption { position: absolute; z-index: 1; left: 20px; bottom: 17px; color: white; font-family: Georgia, serif; font-size: 18px; }
+.gallery-tall { grid-row: span 2; }
+.gallery-wide { grid-column: span 2; }
+.gallery-quote { padding: 70px 20px; text-align: center; background: var(--brown); }
+.gallery-quote p { color: white; font-family: Georgia, serif; font-size: clamp(25px, 4vw, 40px); font-style: italic; margin-bottom: 25px; }
+.button-light { background: white; color: var(--brown); }
+.button-light:hover { background: #f2e7dc; }
+
+@media (max-width: 900px) {
+  .visit-section { gap: 30px; }
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 210px; }
+}
+@media (max-width: 650px) {
+  .visit-section { flex-direction: column; align-items: stretch; }
+  .visit-details { width: 100%; }
+  .gallery-grid { grid-template-columns: 1fr; grid-auto-rows: 250px; }
+  .gallery-tall, .gallery-wide { grid-row: auto; grid-column: auto; }
+  .gallery-hero { padding: 58px 18px; }
+}
+
+/* HOME PAGE — simple interactive coffee suggestion */
+.coffee-picker { background: var(--cream); }
+.coffee-picker .section-heading > p:last-child { color: var(--muted); font-size: 13px; margin-top: 14px; }
+.picker-actions { display: flex; flex-direction: column; align-items: center; gap: 15px; }
+.picker-actions p { min-height: 24px; margin: 0; color: var(--brown); font-size: 13px; text-align: center; }
+.picker-actions button { font-family: inherit; }

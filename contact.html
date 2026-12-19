@@ -14,7 +14,7 @@
       <span></span><span></span><span></span>
     </label>
     <nav class="main-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Coffee menu</a><a href="desserts.html">Desserts</a><a class="active" href="contact.html">Contact</a>
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Coffee menu</a><a href="desserts.html">Desserts</a><a href="gallery.html">Gallery</a><a class="active" href="contact.html">Contact</a>
     </nav>
     <a class="header-button" href="menu.html">Explore menu</a>
   </header>
@@ -36,11 +36,11 @@
       </div>
       <!-- This is a visual-only form; no backend is connected -->
       <form class="contact-form" action="#" method="get">
-        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Name">
-        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com">
-        <label for="message">Your message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..."></textarea>
+        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Name" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="message">Your message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
         <button class="button button-dark" type="submit">Send message ↗</button>
-        <small>Demo form for the project — it does not send messages.</small>
+        <small>Demo form: fields are checked in the browser, but messages are not sent.</small>
       </form>
     </section>
   </main>
